@@ -13,7 +13,7 @@ const SERIF: FontData = {"upm": 2048, "glyphs": {"a": {"w": 1024, "d": "M546 961
 
 // ---- the holder's real badge (claimed 2026-12-09) ----
 const BADGE_ID = "1776"; // AgentQuest badge token id
-const STREAK_DAYS = 2; // daily check-in streak (9 Dec = 1, 10 Dec = 2, 11 Dec = 3)
+const STREAK_DAYS = 3; // daily check-in streak (9 Dec = 1, 10 Dec = 2, 11 Dec = 3)
 const HOLDER_WALLET = "0x389D9babE9Bc503A47896fc043f8736864689c33"; // wallet holding the badge
 const GROWTH_IDEA =
   "This week, host a 15-minute first-quest sprint: walk newcomers from " +
